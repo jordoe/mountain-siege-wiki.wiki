@@ -1,7 +1,21 @@
 <ul>
-  <li>[[🏠 Home|Home]]
-    <ul>
-      <li>[[Test|Test Page]]</li>
-    </ul>
-</li>
+  <li>[[🏠 Home|Home]]</li>
+  <li>[[🙍‍♂️ Units|Units]]</li>
+  <ul>
+    <li>[[😇 Allied Units|Allied Units]]</li>
+    <li>[[😡 Enemy Units|Enemy Units]]</li>
+  </ul>
+  <li>[[🧱 Buildings|Buildings]]</li>
+  <ul>
+    <li>[[🗼 Towers|Towers]]</li>
+    <li>[[🏠 Other Buildings|Other Buildings]]</li>
+  </ul>
+  <li>[[🗻 Terrain|Terrain]]</li>
+  <ul>
+    <li>[[🗺 Maps|Maps]]</li>
+    <li>[[🍃 Seasons|Seasons]]</li>
+    <li>[[❎ Grid|Grid]]</li>
+  </ul>
+  <li>[[📜 Lore|Lore]]</li>
+  <li>[[⚙ Mechanics|Mechanics]]</li>
 </ul>
