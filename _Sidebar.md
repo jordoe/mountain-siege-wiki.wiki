@@ -5,7 +5,7 @@
     <li>[[😇 Allied Units|Allied Units]]</li>
     <li>[[😡 Enemy Units|Enemy Units]]</li>
   </ul>
-  <li>[[🧱 Buildings|Buildings]]</li>
+  <li>[[🧱 Buildings]]</li>
   <ul>
     <li>[[🗼 Towers|Towers]]</li>
     <li>[[🏠 Other Buildings|Other Buildings]]</li>
