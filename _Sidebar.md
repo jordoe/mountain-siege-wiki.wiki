@@ -8,7 +8,7 @@
   <li>[[🧱 Buildings]]</li>
   <ul>
     <li>[[🗼 Towers|Towers]]</li>
-    <li>[[🏠 Other Buildings|Other Buildings]]</li>
+    <li>[[🏛 Other Buildings|Other Buildings]]</li>
   </ul>
   <li>[[🗻 Terrain|Terrain]]</li>
   <ul>
