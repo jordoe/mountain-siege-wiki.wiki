@@ -20,6 +20,7 @@ Actúa como objetivo secundario de las fuerzas del enemigo, permitiéndole así 
 Tiene una banderita con el escudo de la Casa Feudal y los batallones que dependan de esta fortaleza llevarán también la bandera.
 ## Batallones
 Permiten generar batallones para ayudar a la defensa del castillo.
+> Más info [[aquí|Allied-Units]]
 
 # Torre de avanzadilla _(no es seguro que se mantenga)_
 
