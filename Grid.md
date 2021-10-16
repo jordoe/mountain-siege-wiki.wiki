@@ -1,7 +1,9 @@
 # Reacción de los elementos de juego a la grid
 
-## 🗼 Torres y 🏛Edificios
-Todas las torres hacen snap directo a la grid y se centran en una de sus casillas. Si la casilla está ocupada por un edificio no se puede colocar la torre. Si la casilla está ocupada por una unidad, la unidad se aparta para poder colocar la torre
+## 🗼 Torres y 🏛 Edificios
+Todas las torres y edificios hacen snap directo a la grid y se centran en una de sus casillas. 
+* Si la casilla está ocupada por un edificio no se pueden colocar. 
+* Si la casilla está ocupada por una unidad, la unidad se aparta para poder colocar la torre o edificio.
 
 ## 🧱 Muros
 Los muros se dividen en dos partes:
