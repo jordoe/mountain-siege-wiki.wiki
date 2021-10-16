@@ -1,4 +1,6 @@
 Son relevantes para [[ganar la partida|win-condition#preparar-el-terreno]] y poder enfrentarse al [[señor oscuro|Win-Condition#señor-oscuro]].
+<br>
+Todos los capitanes comparten modelo 3D salvo por alguna posible variación mínima. Son batallones de una sola unidad y tremendamente poderosos. Lideran los ejércitos del señor oscuro en los asaltos al castillo.
 
 | Capitán | Descripción |
 | --- | :--- |
