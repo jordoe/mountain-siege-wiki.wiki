@@ -1,3 +1,3 @@
-[[Maps]]
-[[Grid]]
-[[Maps]]
+* [[🗺 Maps]]
+* [[🍃 Seasons]]
+* [[✅ Grid]]
