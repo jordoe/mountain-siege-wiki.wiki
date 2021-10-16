@@ -19,6 +19,7 @@
   <li>[[📜 Lore|Lore]]</li>
   <li>[[⚙ Mechanics|Mechanics]]</li>
   <ul>
+    <li>[[❔ RNG|RNG]]</li>
     <li>[[🏆 Win Condition|Win Condition]]</li>
   </ul>
 </ul>
