@@ -17,5 +17,12 @@ En el caso de querer poner una unión sobre una casilla en la cual ya hay una to
 Conectan dos uniones entre sí.
 
 ## Puertas
+Ignoran la grid. Solo se pueden colocar sobre un muro.
 
 ## Unidades
+La grid solo afecta al punto objetivo hacia el cual avanzan las unidades. 
+<br> <br>
+¿Que quiere decir esto? 
+<br> <br>
+Básicamente el pathfinding de las unidades ignora por completo la grid, pero toda unidad al quedarse quieta tiene que hacerlo dentro de una casilla de grid. Esto va a ser usado principalmente por los batallones aliados y por los ejércitos enemigos antes de lanzarse al ataque, ya que en cualquier otro momento las unidades van a estar siempre en movimiento.
+
