@@ -13,6 +13,7 @@ Ciclo de estaciones con algunos modificadores que pueden tomar efecto o no. <br>
 | Talento | Descripción |
 | --- | :--- |
 | Arqueros Élficos | _"¿Ves esa mosca a 500km?"_ <br> Los arqueros ganan una mejora de rango y velocidad de disparo. |
+| Dwarven Contraptions | _"¿Ves esto chico? ¡La mejor tecnología enana que el dinero puede comprar!"_ <br> Las ballestas y catapultas ganan una mejora de cadencia de tiro y de precisión. |
 
 ## Recursos
 | Talento | Descripción |
