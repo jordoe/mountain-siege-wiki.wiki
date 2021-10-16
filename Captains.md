@@ -9,5 +9,5 @@ Son relevantes para [[ganar la partida|win-condition#preparar-el-terreno]] y pod
 | 5 | _"xx"_ <br> xx |
 | 6 | _"xx"_ <br> xx |
 | 7 | _"xx"_ <br> xx |
-| 8 | _"xx"_ <br> xx |
-| 9 | _"xx"_ <br> xx |
+| 8 | _"xx"_ <br> Alto y fuerte, puede enfrentarse con un batallón entero y ganar. |
+| 9 | _"xx"_ <br> Un aura de terror le rodea y toda unidad (del jugador) que entre en contacto con ella sale corriendo. |
