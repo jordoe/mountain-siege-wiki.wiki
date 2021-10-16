@@ -1,2 +1,4 @@
 # Puntería
-Los disparos de las [[torres|Towers]] se desvían dentro de un cierto rango alrededor de la unidad a la cual está apuntando la torre. Cómo si dibujáramos una diana alrededor de la unidad. Este rango es variable según a qué unidad esté apuntando la torre.
+Los disparos de las [[torres|Towers]] se desvían dentro de un cierto rango alrededor de la unidad a la cual está apuntando la torre. Cómo si dibujáramos una diana alrededor de la unidad. 
+<br>
+Este rango es variable según a qué unidad esté apuntando la torre. De esta forma podemos favorecer que una torre acierte más disparando a un cierto tipo de enemigo.
