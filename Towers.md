@@ -1,4 +1,4 @@
-Para saber más sobre como apuntas las torres, aquí se habla de [[puntería|Mechanics#puntería]].
+> Para saber más sobre como apuntan las torres, aquí se habla de [[puntería|Mechanics#puntería]].
 # Arqueros
 Rápida y precisa, esta es la torre perfecta para lidiar con las tropas de infantería enemiga.
 ## Comportamiento
