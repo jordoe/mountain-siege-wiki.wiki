@@ -21,3 +21,6 @@ Ciclo de estaciones con algunos modificadores que pueden tomar efecto o no. <br>
 | ¡Reparaciones! | _"Sana Sana, culito de rana."_ <br> Todos los edificios dañados son reparados por arte de magia, incluido el castillo. |
 | Oro | _"¿Puedo darle a necesidad?"_ <br> Le da al jugador una cierta cantidad de oro. |
 | xxx | _"xx"_ <br> xx |
+
+# Loot Enemigos
+Los enemigos sueltan edificios
