@@ -1,1 +1,1 @@
-Son relevantes para [[ganar la partida|win condition]] y poder enfrentarse al señor oscuro.
+Son relevantes para [[ganar la partida|win-condition#preparar-el-terreno]] y poder enfrentarse al [[señor oscuro|Win-Condition#señor-oscuro]].
