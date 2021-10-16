@@ -11,6 +11,7 @@ Lenta, precisa y muy muy potente. Esta torre puede perforar cualquier coraza y h
 ## Comportamiento
 | Comportamiento | Descripción |
 | --- | :--- |
+| xxx | _"xx"_ <br> xx |
 
 # Catapulta
 Lenta y muy poco precisa pero terriblemente potente y con daño en área! Devastadora contra grandes ejércitos y la mejor manera de acabar con las unidades de asedio del enemigo.
