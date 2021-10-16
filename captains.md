@@ -1,0 +1,1 @@
+Son relevantes para [[ganar la partida|win condition]] y poder enfrentarse al señor oscuro.
