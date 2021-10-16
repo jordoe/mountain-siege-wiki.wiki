@@ -11,7 +11,9 @@ Lenta, precisa y muy muy potente. Esta torre puede perforar cualquier coraza y h
 ## Comportamiento
 | Comportamiento | Descripción |
 | --- | :--- |
-| xxx | _"xx"_ <br> xx |
+| Tiempo de recarga | _"Son como flechas, pero más grandes. Por eso tardamos más en dispararlas."_ <br> Más lenta que los arqueros pero más rápida que la catapulta. |
+| Puntería |  _"-Si pesa más que tres vacas, le podemos dar. -¿Y si pesa menos? -¿Tú me escuchas cuando hablo? "_ <br> Si la unidad mide más de 1x1 le aciertan el ratio de aciertos es muy alto, si no, baja un poco. |
+| Penetración de Armadura | _"Estas puntas de acero pueden con cualquier cosa chico. Te lo digo yo."_ <br> Al impactar contra una unidad esta se tambalea si es grande o se queda clavada en el suelo si es pequeña. A los arietes no les afecta. |
 
 # Catapulta
 Lenta y muy poco precisa pero terriblemente potente y con daño en área! Devastadora contra grandes ejércitos y la mejor manera de acabar con las unidades de asedio del enemigo.
