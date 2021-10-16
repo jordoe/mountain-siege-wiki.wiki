@@ -2,7 +2,7 @@
 Divide el terreno o tablero de juego en una serie de casillas idénticas entre sí.
 
 ## Tamaño
-Cada casilla mide lo que ocuparía un escuadrón de 4x4 unidades de infantería (soldados u orcos).
+Cada casilla mide lo que ocuparía un escuadrón de 4x4 unidades de infantería (soldados u orcos). <br>
 De esta forma:
 |Unidad|Tamaño|Uds. por casilla| Uds. max por casilla|
 | --- | :---: | --- | --- |
