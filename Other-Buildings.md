@@ -1,4 +1,5 @@
 # Castillo
+Edificio principal al que van a atacar los enemigos, si se rompe se pierde la partida.
 
 ## Mejoras _(no es seguro que se mantenga)_
 | Mejora | Descripción |
@@ -8,7 +9,12 @@
 | Reforzad las murallas | Aumenta la vida máxima del castillo |
 | Mina de oro | Le da al jugador unos ingresos regulares de oro |
 
-# Fortaleza de Señor Feudal
+# Fortaleza de Casa Feudal
+Actúa como objetivo secundario de las fuerzas del enemigo, permitiéndole así al jugador dividir a los enemigos en dos frentes distintos. 
+<br>
+Permiten generar batallones para ayudar a la defensa del castillo.
+<br>
+Tiene una banderita con el escudo de la Casa Feudal y los batallones que dependan de esta fortaleza llevarán también la bandera.
 
 # Torre de avanzadilla _(no es seguro que se mantenga)_
 
