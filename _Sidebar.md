@@ -4,6 +4,7 @@
   <ul>
     <li>[[😇 Allied Units|Allied Units]]</li>
     <li>[[😡 Enemy Units|Enemy Units]]</li>
+    <li>[[😈 Captains|Captains]]</li>
   </ul>
   <li>[[🧱 Buildings]]</li>
   <ul>
