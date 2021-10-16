@@ -1,3 +1,9 @@
+|Table of contents|
+|---|
+| [[Estaciones\|RNG#estaciones]] |
+| [[Talentos\|RNG#Talentos]] |
+| [[Loot Enemigos\|RNG#Loot-Enemigos]] |
+
 # Estaciones
 Ciclo de estaciones con algunos modificadores que pueden tomar efecto o no. <br>
 [[🍃 Estaciones | Seasons]]
