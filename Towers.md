@@ -3,7 +3,7 @@ Rápida y precisa, esta es la torre perfecta para lidiar con las tropas de infan
 ## Comportamiento
 | Comportamiento | Descripción |
 | --- | :--- |
-| Tiempo de recarga | _""_ <br> |
+| Tiempo de recarga | _"Piauuu, piauuuu, piauuuu"_ <br> Con suficiente entrenamiento los arqueros de la torre pueden llegar a disparar varias torres por segundo. |
 | Puntería |  _"¿Qué ven tus ojos de elfo?"_ <br> La torre más precisa. Recién colocada los arqueros son aún novatos y fallan más, pero cuando alcanza el nivel máximo no fallan casi un tiro. |
 
 # Ballesta Pesada
