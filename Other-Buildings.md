@@ -1,3 +1,8 @@
+* Se reparan con el tiempo
+* Se pueden reparar rápido con recursos
+* Si se rompen del todo hay que pagar por arreglarlos 
+
+
 # Castillo
 Edificio principal al que van a atacar los enemigos, si se rompe se pierde la partida.
 
