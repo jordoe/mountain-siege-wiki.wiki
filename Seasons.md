@@ -15,7 +15,7 @@ Reinan los ocres, rojos y marrones. Hojas en movimiento que caen de los árboles
 | Evento | Descripción |
 | :---:  | :---  |
 | Lluvias | El suelo se encharca y se embarra. Las unidades pueden cruzar charcos pero caminan más lento al hacerlo. Al salir de un charco la penalización disminuye de forma gradual (van chorreando el agüita poco a poco). <br /> _(No se puede construir sobre mojado?)_ |
-| Berrea| Llueve y caen rayos de forma periódica e indiscriminada sobre el terreno. Los rayos dañan tanto a unidades como a edificios.  |
+| Berrea | Llueve y caen rayos de forma periódica e indiscriminada sobre el terreno. Los rayos dañan tanto a unidades como a edificios.  |
 
 
 # Invierno
@@ -23,8 +23,12 @@ Azules y grises. Caen copos del cielo y se forman bancos de nieve por el mapa. T
 
 | Evento | Descripción |
 | :---:  | :---  |
-| Ola de frío| Aparecen bancos de hielo, las unidades se deslizan rápidamente en línea recta por ellos. |
+| Ola de frío | Aparecen bancos de hielo, las unidades se deslizan rápidamente en línea recta por ellos. |
 
 
 # Primavera
 Explosión de color
+
+| Evento | Descripción |
+| :---:  | :---  |
+| ¡Alergia! | Aparecen bancos de polen por el mapa que se desplazan lentamente alrededor de un área. <br> Las unidades ("de carne") al cruzarlos sueltan un cómico _Acheeeww_ y se paralizan un segundito antes de seguir andando. |
