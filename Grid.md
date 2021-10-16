@@ -1,9 +1,9 @@
 # Reacción de los elementos de juego a la grid
 
-## Torres
+## 🗼 Torres
 Todas las torres hacen snap directo a la grid y se centrar en una de sus casillas.
 
-## Muros
+## 🧱 Muros
 Los muros se dividen en dos partes:
 * Unión entre muros
 * Muro como tal
@@ -16,10 +16,10 @@ En el caso de querer poner una unión sobre una casilla en la cual ya hay una to
 ### Muros
 Conectan dos uniones entre sí.
 
-## Puertas
+## 🚪 Puertas
 Ignoran la grid. Solo se pueden colocar sobre un muro.
 
-## Unidades
+## 🕺 Unidades
 La grid solo afecta al punto objetivo hacia el cual avanzan las unidades. 
 <br> <br>
 ¿Que quiere decir esto? 
