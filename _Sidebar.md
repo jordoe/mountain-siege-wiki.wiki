@@ -18,4 +18,7 @@
   </ul>
   <li>[[📜 Lore|Lore]]</li>
   <li>[[⚙ Mechanics|Mechanics]]</li>
+  <ul>
+    <li>[[🏆 Win Condition|Win Condition]]</li>
+  </ul>
 </ul>
