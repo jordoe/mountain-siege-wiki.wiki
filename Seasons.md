@@ -1,4 +1,5 @@
-
+A lo largo del desarrollo de la partida las estaciones se suceden de forma secuencial y cíclica. <br> 
+Verano >> Otoño >> Invierno >> Primavera >> Verano >> ...
 
 # Verano
 Gama de colores saturada pero tirando a amarillos y verdes para mostrar el calor que hace. Las flores de la primavera han desaparecido.
