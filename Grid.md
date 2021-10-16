@@ -1,0 +1,21 @@
+# Reacción de los elementos de juego a la grid
+
+## Torres
+Todas las torres hacen snap directo a la grid y se centrar en una de sus casillas.
+
+## Muros
+Los muros se dividen en dos partes:
+* Unión entre muros
+* Muro como tal
+
+### Uniones de muros
+Son la pieza que podemos colocar sobre el tablero de juego. Se ciñen a la grid igual que las torres. 
+<br> <br>
+En el caso de querer poner una unión sobre una casilla en la cual ya hay una torre, dicha torre pasará a comportarse a efectos como una unión de muro. Básicamente, la unión se crea pero no activa su modelo 3D.
+
+### Muros
+Conectan dos uniones entre sí.
+
+## Puertas
+
+## Unidades
