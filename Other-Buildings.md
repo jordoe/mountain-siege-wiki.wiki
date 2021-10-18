@@ -1,6 +1,8 @@
 * Se reparan con el tiempo
 * Se pueden reparar rápido con recursos
 * Si se rompen del todo hay que pagar por arreglarlos 
+* Pueden subir de nivel pagando recursos
+* No tienen experiencia
 
 
 # Castillo
