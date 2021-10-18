@@ -14,7 +14,7 @@ De esta forma:
 | Trol | 2x2 | 4 - (2x2) | 4 - (2x2) |
 | Ariete | 3x3 | 1 - (1x1) | 1 - (1x1) |
 | Soldado | 1x1 | 9 - (3x3) | 16 - (4x4) |
-| Jinete | 1x2 | 8 - (4x2) | 10 - (5x2) |
+| Jinete | 1x2 | 6 - (3x2) | 8 - (4x2) |
 
 ## Apariencia
 La zona no accesible no renderiza grid. 
