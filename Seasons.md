@@ -1,4 +1,13 @@
-A lo largo del desarrollo de la partida las estaciones se suceden de forma secuencial y cíclica. <br> 
+|Table of contents|
+|---|
+| [[Verano\|Seasons#Verano]] |
+| [[Otoño\|Seasons#Otoño]] |
+| [[Invierno\|Seasons#LInvierno]] |
+| [[Primavera\|Seasons#Primavera]] |
+
+
+A lo largo del desarrollo de la partida las estaciones se suceden de forma secuencial y cíclica.
+
 Verano >> Otoño >> Invierno >> Primavera >> Verano >> ...
 
 # Verano
