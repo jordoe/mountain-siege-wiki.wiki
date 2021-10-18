@@ -2,7 +2,7 @@
 |---|
 | [[Verano\|Seasons#Verano]] |
 | [[Otoño\|Seasons#Otoño]] |
-| [[Invierno\|Seasons#LInvierno]] |
+| [[Invierno\|Seasons#Invierno]] |
 | [[Primavera\|Seasons#Primavera]] |
 
 
