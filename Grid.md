@@ -1,7 +1,7 @@
 
 # Grid
 Divide el terreno o tablero de juego en una serie de casillas idénticas entre sí.
-<br>
+
 El borde del tablero tiene un ancho de 2 casillas de grid y no es accesible para el jugador. No puede construir ni mover unidades a esa zona. Está reservada para que los enemigos instanciados tengan un margen de movimiento hasta llegar al límite del mapa jugable.
 
 ## Tamaño
