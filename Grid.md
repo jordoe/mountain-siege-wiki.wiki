@@ -14,6 +14,9 @@ De esta forma:
 | Soldado | 1x1 | 16 - (4x4) | 25 - (5x5) |
 | Jinete | 1x2 | 8 - (4x2) | 10 - (5x2) |
 
+## Apariencia
+La zona no accesible no renderiza grid. La zona accesible la renderiza igual que el bad north.
+
 # Reacción de los elementos de juego a la grid
 
 ## 🗼 Torres y 🏛 Edificios
