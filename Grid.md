@@ -7,7 +7,7 @@ De esta forma:
 |Unidad|Tamaño|Uds. por casilla| Uds. max por casilla|
 | --- | :---: | --- | --- |
 | Orco | 1x1 | 16 - (4x4) | 25 - (5x5) |
-| Trol | 2x2 | 4 - (2x2) | 16 - (4x4) |
+| Trol | 2x2 | 4 - (2x2) | 4 - (2x2) |
 | Ariete | 3x3 | 1 - (1x1) | 1 - (1x1) |
 | Soldado | 1x1 | 16 - (4x4) | 25 - (5x5) |
 | Jinete | 1x2 | 8 - (4x2) | 10 - (5x2) |
