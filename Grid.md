@@ -17,6 +17,7 @@ De esta forma:
 
 ## Apariencia
 La zona no accesible no renderiza grid. La zona accesible la renderiza igual que el bad north.
+![hey](https://media.discordapp.net/attachments/821805271118643230/899677858551693332/unknown.png?width=1440&height=608)
 
 # Reacción de los elementos de juego a la grid
 
