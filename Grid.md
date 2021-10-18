@@ -19,7 +19,7 @@ Todas las torres y edificios hacen snap directo a la grid y se centran en una de
 * Si la casilla está ocupada por un edificio no se pueden colocar. 
 * Si la casilla está ocupada por una unidad, la unidad se aparta para poder colocar la torre o edificio.
 
-|Edificio|Tamaño en casillas|
+| Edificio | Tamaño en casillas |
 | --- | :---: |
 | Torre | 1x1 |
 | Castillo | 4x4 |
