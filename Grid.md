@@ -1,3 +1,10 @@
+|Table of contents|
+|---|
+| [[Definición Grid\|Grid#Grid]] |
+| [[Tamaño\|Grid#Tamaño]] |
+| [[Apariencia\|Grid#Apariencia]] |
+| [[Primavera\|Grid#Primavera]] |
+
 
 # Grid
 Divide el terreno o tablero de juego en una serie de casillas idénticas entre sí.
