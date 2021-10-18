@@ -22,5 +22,6 @@
   <ul>
     <li>[[❔ RNG|RNG]]</li>
     <li>[[🏆 Win Condition|Win Condition]]</li>
+    <li>[[🎥 Camera|Camera]]</li>
   </ul>
 </ul>
