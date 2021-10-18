@@ -21,11 +21,12 @@
     <li>[[❔ RNG|RNG]]</li>
     <li>[[🏆 Win Condition|Win Condition]]</li>
   </ul> 
- <li>[[📚 Other Elements|Other Elements]]</li>
+ <li>[[📖 Other Elements|Other Elements]]</li>
   <ul>
     <li>[[🎨 Art|Art]]</li>
     <li>[[📜 Lore|Lore]]</li>
     <li>[[📈 Marketing|Marketing]]</li>
     <li>[[🔊 Sound|Sound]]</li>
   </ul>
+ <li>[[📚 Articles & Videos|Articles & Videos]]</li>
 </ul>
