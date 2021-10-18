@@ -17,6 +17,7 @@ De esta forma:
 
 ## Apariencia
 La zona no accesible no renderiza grid. 
+
 La zona accesible la renderiza igual que el bad north.
 
 ![hey](https://github.com/jordoe/mountain-siege-wiki/blob/master/bad%20north%20grid.png?raw=true)
