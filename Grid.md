@@ -16,7 +16,8 @@ De esta forma:
 | Jinete | 1x2 | 8 - (4x2) | 10 - (5x2) |
 
 ## Apariencia
-La zona no accesible no renderiza grid. La zona accesible la renderiza igual que el bad north.
+La zona no accesible no renderiza grid. 
+La zona accesible la renderiza igual que el bad north.
 
 ![hey](https://github.com/jordoe/mountain-siege-wiki/blob/master/bad%20north%20grid.png?raw=true)
 
