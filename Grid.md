@@ -1,9 +1,13 @@
 |Table of contents|
 |---|
 | [[Definición Grid\|Grid#Grid]] |
-| [[Tamaño\|Grid#Tamaño]] |
-| [[Apariencia\|Grid#Apariencia]] |
-| [[Primavera\|Grid#Primavera]] |
+| [[ - Tamaño\|Grid#Tamaño]] |
+| [[ - Apariencia\|Grid#Apariencia]] |
+| [[Elementos de juego y Grid\|Grid##reacción-de-los-elementos-de-juego-a-la-grid]] |
+| [[ - Torres y Edificios\|Grid#-torres-y--edificios]] |
+| [[ - Muros\|Grid#-Muros]] |
+| [[ - Puertas\|Grid#-Puertas]] |
+| [[ - Unidades\|Grid#-Unidades]] |
 
 
 # Grid
