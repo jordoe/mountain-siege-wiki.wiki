@@ -28,5 +28,5 @@
     <li>[[📈 Marketing|Marketing]]</li>
     <li>[[🔊 Sound|Sound]]</li>
   </ul>
- <li>[[📚 Articles & Videos|Articles & Videos]]</li>
+ <li>[[📚 Articles & Videos|Articles and Videos]]</li>
 </ul>
