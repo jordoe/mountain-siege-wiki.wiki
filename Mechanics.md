@@ -6,4 +6,6 @@ Este rango es variable según a qué unidad esté apuntando la torre. De esta fo
 # Puntuación
 |Unidad|Puntuación|Bonus por batallón|
 | --- | --- | --- |
-||||
+| Orco | 5 * nivel_unidad | 15 * nivel_unidad|
+| Troll |||
+| Ariete |||
