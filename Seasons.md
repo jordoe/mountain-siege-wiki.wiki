@@ -40,4 +40,4 @@ Explosión de color
 
 | Evento | Descripción |
 | :---:  | :---  |
-| ¡Alergia! | Aparecen bancos de polen por el mapa que se desplazan lentamente alrededor de un área. <br> Las unidades ("de carne") al cruzarlos sueltan un cómico _Acheeeww_ y se paralizan un segundito antes de seguir andando. |
+| ¡Alergia! |  _"Acheeeww... ¿Tiene alguien un clinex?"_ <br> Aparecen bancos de polen por el mapa que se desplazan lentamente alrededor de un área. <br> Las unidades ("de carne") al cruzarlos sueltan un cómico _Acheeeww_ y se paralizan un segundito antes de seguir andando. |
