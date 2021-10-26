@@ -30,6 +30,12 @@ Permiten generar batallones para ayudar a la defensa del castillo.
 
 # Torre de avanzadilla _(no es seguro que se mantenga)_
 
+- adds a building zone around itself
+- can be placed anywhere
+- low cost
+
+
+
 # Muros
 > Para más info sobre los muros y cómo se comportar en la grid pincha [[aquí|Grid#-muros]].
 
