@@ -5,6 +5,10 @@
 * Pueden subir de nivel pagando recursos
 * No tienen experiencia
 
+- puede ser recolocados
+- pueden ser dañados
+- si están dañados no pueden ser recolocados
+
 
 # Castillo
 Edificio principal al que van a atacar los enemigos, si se rompe se pierde la partida.
