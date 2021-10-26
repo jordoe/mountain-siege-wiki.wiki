@@ -1,4 +1,5 @@
-* Se reparan con el tiempo
+# 📋 Info General
+* Son reparados poco a poco por albañiles muy muy chiquititos.
 * Se pueden reparar rápido con recursos
 * Si se rompen del todo hay que pagar por arreglarlos 
 * Pueden subir de nivel pagando recursos
