@@ -1,3 +1,11 @@
+# 📋 Info General
+Main means of defense for the player against the hordes of the enemy.
+
+* Each tower has three (3) different mastery levels gained slowly over time or more quickly by killing enemy units. The higher the mastery the stronger the tower.
+* Towers can be relocated by the player, but by doing so, all mastery levels gained will be lost.
+* Towers cannot be targeted nor destroyed by the enemy.
+* _All towers can be built on top of themselves to make them higher, giving them increased reach._ **SUBJECT TO CHANGE**
+
 > Para saber más sobre como apuntan las torres, aquí se habla de [[puntería|Mechanics#puntería]].
 # Arqueros
 Rápida y precisa, esta es la torre perfecta para lidiar con las tropas de infantería enemiga.
