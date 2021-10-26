@@ -45,3 +45,12 @@ No son atacados por los enemigos salvo cuando no hay ninguna otra vía de acceso
 
 # Puertas
 > Para más info sobre las puertas y cómo se comportar en la grid pincha [[aquí|Grid#-puertas]].
+- point of access between walls
+- if open, units can pass through
+- closes for enemies and opens for allies
+
+### Estados
+- always open
+- always closed
+- defensive (closed, always opens for allies)
+
