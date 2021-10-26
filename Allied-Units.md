@@ -1,14 +1,15 @@
 # 📋 Info General
-Can be controlled by the player.
+Son controladas por el jugador.
 
-When still they'll hold a defensive possition.
+Mientras esten quietas mantendrán una posición defensiva.
+> IDEA: que puedan estar "relajados" o "tensos" en función de si hay o no enemigos cerca.
 
-They’ll engage nearby enemy units (once they enter within a certain radius).
+Si hay enemigos dentro de un cierto radio irán a atacarlos.
 
 # Unidades
 
 ## Soldado
-Like an orc, but slightly faster.
+Igual que los orcos, pero ligeramente más rápidos.
 
 ## Caballería
-High damage, very fast units.
+Mucho daño y muy veloces.
