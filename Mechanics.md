@@ -9,3 +9,8 @@ Este rango es variable según a qué unidad esté apuntando la torre. De esta fo
 | Orco | 5 * nivel_unidad | 15 * nivel_unidad|
 | Troll |||
 | Ariete |||
+
+# Aviso Ejército
+Aparece un indicador que muestra la dirección general desde la cual viene el ejército enemigo.
+
+Se muestra cuantas unidades de cada tipo van a venir en la wave siguiente. -> esto puede ser una mejora del [[castillo | Other-Buildings#castillo]].
