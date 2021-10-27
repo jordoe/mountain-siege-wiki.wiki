@@ -41,7 +41,7 @@ Permiten generar batallones para ayudar a la defensa del castillo.
 
 
 # Muros
-> Para más info sobre los muros y cómo se comportar en la grid pincha [[aquí|Grid#-muros]].
+> Para más info sobre los muros y cómo se comportar en la grid pincha [[❎ aquí|Grid#-muros]].
 
 Impiden el paso a todo tipo de unidades terrestres. 
 
