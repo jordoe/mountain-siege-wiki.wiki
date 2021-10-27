@@ -48,7 +48,9 @@ Impiden el paso a todo tipo de unidades terrestres.
 No son atacados por los enemigos salvo cuando no hay ninguna otra vía de acceso a los objetivos.
 
 ## Construcción
-Se colocan pinchando en una casilla de grid y arrastrando hasta donde quieres que lleguen. Mientras tengas recursos para construir, te deja seguir construyendo. Si te quedas sin recursos te limita hasta donde puedes llegar (la zona de muro que no puedes construir se tinta de rojo).
+Se colocan pinchando en una casilla de grid y arrastrando hasta donde quieres que lleguen. 
+
+Mientras tengas recursos para construir, te deja seguir construyendo. Si te quedas sin recursos te limita hasta donde puedes llegar (la zona de muro que no puedes construir se tinta de rojo).
 
 # Puertas
 > Para más info sobre las puertas y cómo se comportar en la grid pincha [[aquí|Grid#-puertas]].
