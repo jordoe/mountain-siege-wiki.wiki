@@ -5,6 +5,8 @@ Main means of defense for the player against the hordes of the enemy.
 * Towers can be relocated by the player, but by doing so, all mastery levels gained will be lost.
 * Towers cannot be targeted nor destroyed by the enemy.
 * _All towers can be built on top of themselves to make them higher, giving them increased reach._ **SUBJECT TO CHANGE**
+* _Las torres hacen snap a las intesercciones de muro, y pueden actuar como tal._ **SUBJECT TO CHANGE**
+
 
 > Para saber más sobre como apuntan las torres, aquí se habla de [[🎯 puntería|Mechanics#puntería]].
 # Arqueros
