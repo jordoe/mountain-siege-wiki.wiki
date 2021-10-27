@@ -48,6 +48,8 @@ Todas las torres y edificios hacen snap directo a la grid y se centran en una de
 | Fortaleza | 3x3 |
 
 ## 🧱 Muros
+> Para ver la info general de los muros pincha [[aquí|Other-Buildings#muros]].
+
 Los muros se dividen en dos partes:
 * Unión entre muros
 * Muro como tal
