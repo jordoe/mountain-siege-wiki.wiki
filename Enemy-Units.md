@@ -1,5 +1,5 @@
-# 📋 Info
-Enemies are controlled by an evil AI.
+# 📋 Info General
+Los enemigos son controlados por una IA malvada.
 
 They search for a target, either castle or barrac and will try to find a path to reach it and destroy it.
 
