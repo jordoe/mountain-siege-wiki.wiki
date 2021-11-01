@@ -28,6 +28,7 @@
     <li>[[📈 Marketing|Marketing]]</li>
     <li>[[🔊 Sound|Sound]]</li>
     <LI>[[👷‍♂️ Prototype|Prototype]]</li>
+    <LI>[[🏫 Tutorial|Tutorial]]</li>
   </ul>
  <li>[[📚 Articles & Videos|Articles and Videos]]</li>
 </ul>
