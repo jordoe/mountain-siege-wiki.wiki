@@ -14,3 +14,4 @@ Indie devs experiences
 Wave Function Collapse
 ===
 - https://www.youtube.com/watch?v=0bcZb-SsnrA **EPC2018 - Oskar Stalberg - Wave Function Collapse in Bad North**
+- https://www.youtube.com/watch?v=2SuvO4Gi7uY **Superpositions, Sudoku, the Wave Function Collapse algorithm.**
