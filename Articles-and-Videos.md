@@ -10,3 +10,4 @@ Indie devs experiences
 ===
 - https://www.youtube.com/watch?v=g5f7yixtQPc **No-budget father of four indie dev experience**
 - https://www.youtube.com/watch?v=stxVBJem3Rs&t=763s **Crazy man makes indie games for 25 years**
+- https://www.youtube.com/watch?v=0bcZb-SsnrA **EPC2018 - Oskar Stalberg - Wave Function Collapse in Bad North**
