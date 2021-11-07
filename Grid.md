@@ -34,6 +34,8 @@ La zona accesible la renderiza igual que el bad north:
 
 ![hey](https://github.com/jordoe/mountain-siege-wiki/blob/master/bad%20north%20grid.png?raw=true)
 
+> Mas info sobre como el madman lo ha conseguido [[aqui|Articles-and-Videos#wfc]].
+
 # Reacción de los elementos de juego a la grid
 
 ## 🗼 Torres y 🏛 Edificios
