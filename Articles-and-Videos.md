@@ -23,5 +23,6 @@ Wave Function Collapse
 | Title | Description |
 | :--- | :--- |
 |[[ Oskar Stalberg - Wave Function Collapse in Bad North \| https://www.youtube.com/watch?v=0bcZb-SsnrA ]]|_"I like your funny words magic man."_ <p> Presentation from Oskar Stalberg (Bad North) at the Breda University of Applied Sciences Everything Procedural Conference 2018. |
+|[[ ORGANIC TOWNS FROM SQUARE TILES - a talk by OSKAR STÅLBERG \| https://www.youtube.com/watch?v=1hqt8JkYRdI ]]|_"Made Bad North. Ex-Ubisoft. Pretty good at procedural generation."_ <p> Generating cozy towns from cubic tiles at interactive speeds through a mix of Marching Cubes and Wave Function Collapse.|
 |[[ Superpositions, Sudoku, the Wave Function Collapse algorithm. \| https://www.youtube.com/watch?v=2SuvO4Gi7uY ]]|_"Step by step, sort of..."_ <p> In this video I explore the how the wave function collapse algorithm, and explain how I went about implementing it using Blender and Godot. |
 
