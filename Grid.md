@@ -19,7 +19,7 @@ El borde del tablero tiene un ancho de 2 casillas de grid y no es accesible para
 Cada casilla mide 5x5 metros, que es lo que ocuparía un escuadrón de 5x5 unidades de infantería (soldados u orcos). 
 
 De esta forma:
-|Unidad|Tamaño|Uds. por casilla| Uds. max por casilla|
+|Unidad|Tamaño(m)|Uds. por casilla| Uds. max por casilla|
 | --- | :---: | --- | --- |
 | Orco | 1x1 | 9 - (3x3) | 16 - (4x4) |
 | Trol | 2x2 | 4 - (2x2) | 4 - (2x2) |
