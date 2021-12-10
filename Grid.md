@@ -46,8 +46,8 @@ Todas las torres y edificios hacen snap directo a la grid y se centran en una de
 | Edificio | Tamaño en casillas |
 | --- | :---: |
 | Torre | 1x1 |
-| Castillo | 4x4 |
-| Fortaleza | 3x3 |
+| Castillo | 3x3 |
+| Fortaleza | 2x2 |
 
 ## 🧱 Muros
 > Para ver la info general de los muros pincha [[aquí|Other-Buildings#muros]].
