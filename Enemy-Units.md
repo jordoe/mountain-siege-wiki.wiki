@@ -10,6 +10,8 @@ Between waves they spawn as *loners*: single units or small independent battalio
 
 During waves, *armies* comprised of multiple battalions spawn and dominate the battlefield.
 
+If a unit from a batallion gets lagged behind, it runs to its assigned position in the batallion
+
 ## Stats
 
 Each of unit has 3 different unit levels, with modified attributes, like increased health or damage.
