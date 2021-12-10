@@ -15,4 +15,4 @@ Igual que los orcos, pero ligeramente más rápidos.
 Mucho daño y muy veloces.
 
 ## Arqueros de a pie
-Disparan de lejos
+Disparan de lejos.
