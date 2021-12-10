@@ -13,3 +13,6 @@ Igual que los orcos, pero ligeramente más rápidos.
 
 ## Caballería
 Mucho daño y muy veloces.
+
+## Arqueros de a pie
+Disparan de lejos
