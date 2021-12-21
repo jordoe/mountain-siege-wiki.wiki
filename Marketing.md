@@ -5,6 +5,7 @@ Subir de forma religiosa, todos los sábados, un gif o foto a Reddit y a Twitter
 ## Reddit
 
 Admite videos desde los 10sec hasta unos pocos minutos.
+
 Siempre mejor contenido en movimiento: gifs, vídeos, montajes...
 
 |Subreddit|Rules|Tipo de contenido|
@@ -16,4 +17,5 @@ Siempre mejor contenido en movimiento: gifs, vídeos, montajes...
 
 ## Twitter
 Gifs o imágenes graciosas o espectaculares.
+
 Hashtags: \#screenshotsaturday \#indiedev \#madewithunity
