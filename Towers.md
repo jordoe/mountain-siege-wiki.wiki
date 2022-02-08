@@ -1,3 +1,11 @@
+- [📋 Info General](#-info-general)
+- [Arqueros](#arqueros)
+  - [Comportamiento](#comportamiento)
+- [Ballesta Pesada](#ballesta-pesada)
+  - [Comportamiento](#comportamiento-1)
+- [Catapulta](#catapulta)
+  - [Comportamiento](#comportamiento-2)
+
 # 📋 Info General
 Main means of defense for the player against the hordes of the enemy.
 
@@ -9,8 +17,12 @@ Main means of defense for the player against the hordes of the enemy.
 
 
 > Para saber más sobre como apuntan las torres, aquí se habla de [[🎯 puntería|Mechanics#puntería]].
+
+
 # Arqueros
 Rápida y precisa, esta es la torre perfecta para lidiar con las tropas de infantería enemiga.
+
+
 ## Comportamiento
 | Comportamiento | Descripción |
 | --- | :--- |
