@@ -1,9 +1,14 @@
-![text](img\Imagen_Perfil.png "Hey")
 
-![text](/img/Imagen Perfil.png)
+<img src="./img/Imagen_Perfil.png">
 
-![text](./img/Imagen Perfil.png)
+<img src="img/Imagen_Perfil.png">
 
-![text](./img/Imagen Perfil.png "Hey")
+<img src="img\Imagen_Perfil.png">
 
-[[img\Imagen_Perfil.png]]
+
+<!-- FOR VSCODE -->
+![text](img\Imagen_Perfil.png)
+
+
+<!-- FOR GITHUB -->
+[[img/Imagen_Perfil.png]]
