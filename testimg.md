@@ -13,4 +13,4 @@
 [aqui](Other-Buildings#muros)
 
 
-[aqui](testfolder/fileinfolder.md#Talentos)
+[aqui](testfolder/fileinfolder#Talentos)
