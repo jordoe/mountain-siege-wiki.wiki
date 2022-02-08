@@ -8,9 +8,13 @@
 | bar | something else bla                 |
 
 
+
+
 [[aquí|Other-Buildings#muros]]
 
 [aqui](Other-Buildings#muros)
 
 
-[aqui](testfolder/fileinfolder#Talentos)
+[aqui](testfolder/fileinfolder.md#Talentos)
+
+[aqui](fileinfolder.md#Talentos)
