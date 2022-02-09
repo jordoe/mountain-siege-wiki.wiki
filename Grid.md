@@ -1,14 +1,14 @@
-|Table of contents|
-|---|
-| [[Definición Grid\|Grid#Grid]] |
-| [[ - - Tamaño\|Grid#Tamaño]] |
-| [[ - - Apariencia\|Grid#Apariencia]] |
-| [[Elementos de juego y Grid\|Grid#reacción-de-los-elementos-de-juego-a-la-grid]] |
-| [[ - - Torres y Edificios\|Grid#-torres-y--edificios]] |
-| [[ - - Muros\|Grid#-Muros]] |
-| [[ - - Puertas\|Grid#-Puertas]] |
-| [[ - - Unidades\|Grid#-Unidades]] |
 
+- [Grid](#grid)
+  - [Tamaño](#tamaño)
+  - [Apariencia](#apariencia)
+- [Reacción de los elementos de juego a la grid](#reacción-de-los-elementos-de-juego-a-la-grid)
+  - [🗼 Torres y 🏛 Edificios](#-torres-y--edificios)
+  - [🧱 Muros](#-muros)
+    - [Uniones de muros](#uniones-de-muros)
+    - [Muros](#muros)
+  - [🚪 Puertas](#-puertas)
+  - [🕺 Unidades](#-unidades)
 
 # Grid
 Divide el terreno o tablero de juego en una serie de casillas idénticas entre sí.
@@ -19,13 +19,13 @@ El borde del tablero tiene un ancho de 2 casillas de grid y no es accesible para
 Cada casilla mide 5x5 metros, que es lo que ocuparía un escuadrón de 5x5 unidades de infantería (soldados u orcos). 
 
 De esta forma:
-|Unidad|Tamaño (m)|Uds. por casilla| Uds. max por casilla|
-| --- | :---: | --- | --- |
-| Orco | 1x1 | 9 - (3x3) | 16 - (4x4) |
-| Trol | 2x2 | 4 - (2x2) | 4 - (2x2) |
-| Ariete | 3x3 | 1 - (1x1) | 1 - (1x1) |
-| Soldado | 1x1 | 9 - (3x3) | 16 - (4x4) |
-| Jinete | 1x2 | 6 - (3x2) | 8 - (4x2) |
+| Unidad  | Tamaño (m) | Uds. por casilla | Uds. max por casilla |
+| ------- | :--------: | ---------------- | -------------------- |
+| Orco    |    1x1     | 9 - (3x3)        | 16 - (4x4)           |
+| Trol    |    2x2     | 4 - (2x2)        | 4 - (2x2)            |
+| Ariete  |    3x3     | 1 - (1x1)        | 1 - (1x1)            |
+| Soldado |    1x1     | 9 - (3x3)        | 16 - (4x4)           |
+| Jinete  |    1x2     | 6 - (3x2)        | 8 - (4x2)            |
 
 ## Apariencia
 La zona no accesible no renderiza grid. 
@@ -43,11 +43,11 @@ Todas las torres y edificios hacen snap directo a la grid y se centran en una de
 * Si la casilla está ocupada por un edificio no se pueden colocar. 
 * Si la casilla está ocupada por una unidad, la unidad se aparta para poder colocar la torre o edificio.
 
-| Edificio | Tamaño en casillas |
-| --- | :---: |
-| Torre | 1x1 |
-| Castillo | 3x3 |
-| Fortaleza | 2x2 |
+| Edificio  | Tamaño en casillas |
+| --------- | :----------------: |
+| Torre     |        1x1         |
+| Castillo  |        3x3         |
+| Fortaleza |        2x2         |
 
 ## 🧱 Muros
 > Para ver la info general de los muros pincha [[aquí|Other-Buildings#muros]].
