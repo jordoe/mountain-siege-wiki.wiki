@@ -1,6 +1,6 @@
 
 Haz click 
-[aqui](testfolder/fileinfolder#Talentos)
+[aqui](org/fileinfolder#Talentos)
 o
 [aqui](fileinfolder#Talentos)
 .

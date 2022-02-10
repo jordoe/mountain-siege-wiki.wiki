@@ -1,19 +1,9 @@
-- [GAME ELEMENTS](#game-elements)
+- [GAME](#game)
   - [UNITS](#units)
     - [ALLIED](#allied)
-      - [SOLDIER](#soldier)
-      - [KNIGHT](#knight)
-      - [ARCHER](#archer)
     - [ENEMY](#enemy)
-      - [CAPTAINS](#captains)
-      - [ORC](#orc)
-      - [TROLL](#troll)
-      - [WINGED BEAST](#winged-beast)
   - [BUILDINGS](#buildings)
     - [TOWERS](#towers)
-      - [ARCHER](#archer-1)
-      - [BALLISTA](#ballista)
-      - [GARDEN](#garden)
     - [CASTLE](#castle)
     - [KEEPS](#keeps)
     - [WALLS](#walls)
@@ -21,48 +11,45 @@
   - [TERRAIN](#terrain)
     - [GRID](#grid)
     - [TILES](#tiles)
-      - [TREE](#tree)
-      - [RAVINE](#ravine)
-      - [ROCK](#rock)
-      - [MOUNTAIN](#mountain)
-      - [CLIFF](#cliff)
     - [SEASONS](#seasons)
-- [MECHANICS](#mechanics)
-  - [WIN CONDITION (CAPTAINS & DARK LORD)](#win-condition-captains--dark-lord)
+- [GAME DESIGN](#game-design)
   - [TOWER DEFENSE (TOWERS & WALLS)](#tower-defense-towers--walls)
   - [RTS (KEEPS, LORDS & BATTALIONS)](#rts-keeps-lords--battalions)
+  - [WIN CONDITION (CAPTAINS & DARK LORD)](#win-condition-captains--dark-lord)
   - [RNG](#rng)
-- [TECHNICAL](#technical)
-  - [ART](#art)
-  - [CODE ORG](#code-org)
-  - [CAMERA](#camera)
-  - [SOUND](#sound)
-- [GENERAL](#general)
-  - [LORE](#lore)
   - [TUTORIAL](#tutorial)
+- [TECHNICAL](#technical)
+  - [CAMERA](#camera)
   - [PROTOTYPE](#prototype)
-- [OTHER](#other)
-  - [ARTICLES & VIDEOS](#articles--videos)
+- [GENERAL](#general)
+  - [CODE ORG](#code-org)
+  - [ART](#art)
+  - [SOUND](#sound)
+    - [MUSIC](#music)
+    - [SFX](#sfx)
+  - [LORE](#lore)
   - [MARKETING](#marketing)
+- [MISC](#misc)
+  - [ARTICLES & VIDEOS](#articles--videos)
 
 
-# GAME ELEMENTS
+# GAME
 ## UNITS
 ### ALLIED
-#### SOLDIER
-#### KNIGHT
-#### ARCHER
+<!-- #### SOLDIER -->
+<!-- #### KNIGHT -->
+<!-- #### ARCHER -->
 ### ENEMY
-#### CAPTAINS
-#### ORC
-#### TROLL
-#### WINGED BEAST
+<!-- #### CAPTAINS -->
+<!-- #### ORC -->
+<!-- #### TROLL -->
+<!-- #### WINGED --> BEAST
 
 ## BUILDINGS
 ### TOWERS
-#### ARCHER
-#### BALLISTA
-#### GARDEN
+<!-- #### ARCHER -->
+<!-- #### BALLISTA -->
+<!-- #### GARDEN -->
 ### CASTLE
 ### KEEPS
 ### WALLS
@@ -71,33 +58,35 @@
 ## TERRAIN
 ### GRID
 ### TILES
-#### TREE
-#### RAVINE
-#### ROCK
-#### MOUNTAIN
-#### CLIFF
+<!-- #### TREE -->
+<!-- #### RAVINE -->
+<!-- #### ROCK -->
+<!-- #### MOUNTAIN -->
+<!-- #### CLIFF -->
 ### SEASONS
 
-# MECHANICS
-## WIN CONDITION (CAPTAINS & DARK LORD)
+# GAME DESIGN
 ## TOWER DEFENSE (TOWERS & WALLS)
 ## RTS (KEEPS, LORDS & BATTALIONS)
+## WIN CONDITION (CAPTAINS & DARK LORD)
 ## RNG
+## TUTORIAL
 
 # TECHNICAL
-## ART
-## CODE ORG
 ## CAMERA
-## SOUND
+## PROTOTYPE  
 
 # GENERAL
+## CODE ORG
+## ART
+## SOUND
+### MUSIC
+### SFX
 ## LORE
-## TUTORIAL
-## PROTOTYPE
-
-# OTHER
-## ARTICLES & VIDEOS 
 ## MARKETING
+
+# MISC
+## ARTICLES & VIDEOS 
 
 
 
