@@ -1,5 +1,5 @@
 - [📋 Info General](#-info-general)
-  - [Behaviour](#behaviour)
+  - [Behavior](#behavior)
   - [Stats](#stats)
 - [👺 Units](#-units)
   - [Orcs](#orcs)
@@ -10,16 +10,16 @@
 # 📋 Info General
 Los enemigos son controlados por una IA malvada.
 
-They search for a target, either castle or barrac and will try to find a path to reach it and destroy it.
+They search for a target, either castle or barrack and will try to find a path to reach it and destroy it.
 
 
-## Behaviour
+## Behavior
 
 Between waves they spawn as *loners*: single units or small independent battalions.
 
 During waves, *armies* comprised of multiple battalions spawn and dominate the battlefield.
 
-If a unit from a batallion gets lagged behind, it runs to its assigned position in the batallion
+If a unit from a battalion gets lagged behind, it runs to its assigned position in the battalion
 
 ## Stats
 
@@ -39,7 +39,7 @@ Cheapest of units in the army of the enemy. They'll try to swarm your defenses.
 - high health
 - slow
 - high damage to units, high damage to structures
-- some splash damage or area atacks
+- some splash damage or area attacks
 - come alone or in small groups
 
 ## Rams
@@ -57,14 +57,14 @@ Son relevantes para [[ganar la partida|win-condition#preparar-el-terreno]] y pod
 
 Todos los capitanes comparten modelo 3D salvo por alguna posible variación mínima. Son batallones de una sola unidad y tremendamente poderosos. Lideran los ejércitos del señor oscuro en los asaltos al castillo.
 
-| Capitán | Descripción    |
-| ------- | :------------- |
-| 1       | _"xx"_ <br> xx |
-| 2       | _"xx"_ <br> xx |
-| 3       | _"xx"_ <br> xx |
-| 4       | _"xx"_ <br> xx |
-| 5       | _"xx"_ <br> xx |
-| 6       | _"xx"_ <br> xx |
-| 7       | _"xx"_ <br> xx |
-| 8       | _"xx"_ <br> Alto y fuerte, puede enfrentarse con un batallón entero y ganar. |
+| Capitán | Descripción                                                                                                       |
+| ------- | :---------------------------------------------------------------------------------------------------------------- |
+| 1       | _"xx"_ <br> xx                                                                                                    |
+| 2       | _"xx"_ <br> xx                                                                                                    |
+| 3       | _"xx"_ <br> xx                                                                                                    |
+| 4       | _"xx"_ <br> xx                                                                                                    |
+| 5       | _"xx"_ <br> xx                                                                                                    |
+| 6       | _"xx"_ <br> xx                                                                                                    |
+| 7       | _"xx"_ <br> xx                                                                                                    |
+| 8       | _"xx"_ <br> Alto y fuerte, puede enfrentarse con un batallón entero y ganar.                                      |
 | 9       | _"xx"_ <br> Un aura de terror le rodea y toda unidad (del jugador) que entre en contacto con ella sale corriendo. |

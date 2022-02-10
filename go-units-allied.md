@@ -1,7 +1,13 @@
+- [📋 Info General](#-info-general)
+- [Unidades](#unidades)
+  - [Soldado](#soldado)
+  - [Caballería](#caballería)
+  - [Arqueros de a pie](#arqueros-de-a-pie)
+
 # 📋 Info General
 Son controladas por el jugador.
 
-Mientras esten quietas mantendrán una posición defensiva.
+Mientras estén quietas mantendrán una posición defensiva.
 > IDEA: que puedan estar "relajados" o "tensos" en función de si hay o no enemigos cerca.
 
 Si hay enemigos dentro de un cierto radio irán a atacarlos.

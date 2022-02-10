@@ -1,9 +1,19 @@
 - [GAME](#game)
   - [UNITS](#units)
     - [ALLIED](#allied)
+      - [SOLDIER](#soldier)
+      - [KNIGHT](#knight)
+      - [ARCHER](#archer)
     - [ENEMY](#enemy)
+      - [CAPTAINS](#captains)
+      - [ORC](#orc)
+      - [TROLL](#troll)
+      - [WINGED BEAST](#winged-beast)
   - [BUILDINGS](#buildings)
     - [TOWERS](#towers)
+      - [ARCHER](#archer-1)
+      - [BALLISTA](#ballista)
+      - [GARDEN](#garden)
     - [CASTLE](#castle)
     - [KEEPS](#keeps)
     - [WALLS](#walls)
@@ -11,6 +21,11 @@
   - [TERRAIN](#terrain)
     - [GRID](#grid)
     - [TILES](#tiles)
+      - [TREE](#tree)
+      - [RAVINE](#ravine)
+      - [ROCK](#rock)
+      - [MOUNTAIN](#mountain)
+      - [CLIFF](#cliff)
     - [SEASONS](#seasons)
 - [GAME DESIGN](#game-design)
   - [TOWER DEFENSE (TOWERS & WALLS)](#tower-defense-towers--walls)
@@ -36,20 +51,20 @@
 # GAME
 ## UNITS
 ### ALLIED
-<!-- #### SOLDIER -->
-<!-- #### KNIGHT -->
-<!-- #### ARCHER -->
+#### SOLDIER
+#### KNIGHT
+#### ARCHER
 ### ENEMY
-<!-- #### CAPTAINS -->
-<!-- #### ORC -->
-<!-- #### TROLL -->
-<!-- #### WINGED --> BEAST
+#### CAPTAINS
+#### ORC
+#### TROLL
+#### WINGED BEAST
 
 ## BUILDINGS
 ### TOWERS
-<!-- #### ARCHER -->
-<!-- #### BALLISTA -->
-<!-- #### GARDEN -->
+#### ARCHER
+#### BALLISTA
+#### GARDEN
 ### CASTLE
 ### KEEPS
 ### WALLS
@@ -58,11 +73,11 @@
 ## TERRAIN
 ### GRID
 ### TILES
-<!-- #### TREE -->
-<!-- #### RAVINE -->
-<!-- #### ROCK -->
-<!-- #### MOUNTAIN -->
-<!-- #### CLIFF -->
+#### TREE
+#### RAVINE
+#### ROCK
+#### MOUNTAIN
+#### CLIFF
 ### SEASONS
 
 # GAME DESIGN
