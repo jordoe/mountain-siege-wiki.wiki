@@ -19,12 +19,12 @@
 | (A) **Wheel's turning** |
 | Family ties             |
 | 100 years of war        |
-| Bloodlines           |
+| Bloodlines              |
 | ----------------------- |
-|One Last Tower         |
-|Never Ever Orcs|
-|Last Chance to not Die|
-|Orcs keep Coming|
+| One Last Tower          |
+| Never Ever Orcs         |
+| Last Chance to not Die  |
+| Orcs keep Coming        |
 
 </td><td>
 
@@ -35,38 +35,38 @@
 | Vassal Lords                        |
 | Bailiwick (territorio del alguacil) |
 | Appanage (especie de herencia)      |
-| ----------------------- |
-|Not my Kingdom|
-|**No Land for Kings**|
-|Sword and Towers|
-|**Songs of Siege**|
+| -----------------------             |
+| Not my Kingdom                      |
+| **No Land for Kings**               |
+| Sword and Towers                    |
+| **Songs of Siege**                  |
 
 </td><td>
 
-| Ciudad // Geografía |
-| ------------------- |
-| **Citadel**         |
-| Citadel of light    |
-| **Flatlands**       |
-| King's Mountain     |
+| Ciudad // Geografía     |
 | ----------------------- |
-|Unconquered Lands|
+| **Citadel**             |
+| Citadel of light        |
+| **Flatlands**           |
+| King's Mountain         |
+| ----------------------- |
+| Unconquered Lands       |
 
 </td>
 </td><td>
 
-| Genéricos        |
-| ---------------- |
-| A kingdom at war |
-| Attacked         |
-| Besieged         |
-| **For the king** |
-| Knightdom        |
+| Genéricos               |
 | ----------------------- |
-|Unconquered|
-|**Unsieged**|
-|Stubborn Little Orcs|
-|Orcs and Towers|
+| A kingdom at war        |
+| Attacked                |
+| Besieged                |
+| **For the king**        |
+| Knightdom               |
+| ----------------------- |
+| Unconquered             |
+| **Unsieged**            |
+| Stubborn Little Orcs    |
+| Orcs and Towers         |
 
 </td></tr>
 </table>
