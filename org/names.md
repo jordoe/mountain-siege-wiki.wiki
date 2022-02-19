@@ -49,7 +49,7 @@
 | Citadel of light        |
 | **Flatlands**           |
 | King's Mountain         |
-| Mountain Siege |
+| **Mountain Siege** |
 | ----------------------- |
 | Unconquered Lands       |
 
