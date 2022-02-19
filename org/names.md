@@ -49,6 +49,8 @@
 | Citadel of light    |
 | **Flatlands**       |
 | King's Mountain     |
+| ----------------------- |
+|Unconquered Lands|
 
 </td>
 </td><td>
@@ -62,7 +64,6 @@
 | Knightdom        |
 | ----------------------- |
 |Unconquered|
-|Unconquered Lands|
 |**Unsieged**|
 |Stubborn Little Orcs|
 |Orcs and Towers|
