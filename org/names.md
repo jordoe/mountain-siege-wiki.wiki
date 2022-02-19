@@ -20,6 +20,11 @@
 | Family ties             |
 | 100 years of war        |
 | Bloodlines           |
+| ----------------------- |
+|One Last Tower         |
+|Never Ever Orcs|
+|Last Chance to not Die|
+|Orcs keep Coming|
 
 </td><td>
 
@@ -30,6 +35,11 @@
 | Vassal Lords                        |
 | Bailiwick (territorio del alguacil) |
 | Appanage (especie de herencia)      |
+| ----------------------- |
+|Not my Kingdom|
+|**No Land for Kings**|
+|Sword and Towers|
+|**Songs of Siege**|
 
 </td><td>
 
@@ -50,6 +60,12 @@
 | Besieged         |
 | **For the king** |
 | Knightdom        |
+| ----------------------- |
+|Unconquered|
+|Unconquered Lands|
+|**Unsieged**|
+|Stubborn Little Orcs|
+|Orcs and Towers|
 
 </td></tr>
 </table>
